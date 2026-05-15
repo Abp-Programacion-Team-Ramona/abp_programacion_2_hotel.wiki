@@ -15,4 +15,8 @@ Integrantes:
 
 No se incluyo un sexto integrante al equipo, se decidio desarrollar el proyecto Hotel.
 
+14/05/2026
+
+Tuvimos que reorganizarnos para la entrega ya que se bajo un compañero. Se logro.
+
 
