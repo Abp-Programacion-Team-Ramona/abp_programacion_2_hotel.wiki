@@ -19,4 +19,8 @@ No se incluyo un sexto integrante al equipo, se decidio desarrollar el proyecto 
 
 Tuvimos que reorganizarnos para la entrega ya que se bajo un compañero. Se logro.
 
+01/06/2026
+
+Reprobamos la entrega, principalmente por la calidad del codigo (no pasar W3C y no unificar CSS) ademas de no tener uniformidad entre los casos de uso presentados y las paginas de la maqueta... Nos dividimos las tareas para resolver la correcciones y despues empezar con la evidencia 3.
+
 
